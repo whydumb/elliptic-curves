@@ -25,7 +25,7 @@ export async function rankFeed() {
   if (!pending) {
     pending = (async () => {
       const res = await fetch('https://elliptic-rank.icarm.cloud/database.json', {
-        headers: { 'User-Agent':'QTrace/1.0 (github.com/whydumb/FounderDNA)' },
+        headers: { 'User-Agent':'QTrace/1.0 (github.com/whydumb/elliptic-curves)' },
         signal: AbortSignal.timeout(30000)
       })
       if (!res.ok) throw Error('ICARM unavailable')

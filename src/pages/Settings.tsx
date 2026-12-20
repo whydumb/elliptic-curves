@@ -89,7 +89,7 @@ export function Settings({ profile, resetProfile, syncState }: SettingsProps) {
 
   const leaveWorkspace = async () => {
     await auth.signOut();
-    navigate("/", { replace: true });
+    navigate("/founder", { replace: true });
   };
 
   return (

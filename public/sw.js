@@ -1,6 +1,6 @@
-const CACHE_NAME = "founder-dna-v6";
+const CACHE_NAME = "founder-dna-v7";
 const APP_SHELL = [
-  "/",
+  "/founder",
   "/manifest.webmanifest",
   "/theme-init.js",
   "/brand/founder-dna-icon.svg",
@@ -40,6 +40,6 @@ self.addEventListener("fetch", (event) => {
         caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
         return response;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match("/"))),
+      .catch(() => caches.match(event.request).then((cached) => cached || caches.match("/founder"))),
   );
 });

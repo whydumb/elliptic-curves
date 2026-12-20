@@ -35,7 +35,7 @@ export function PublicLayout({ children }: { children: ReactNode }) {
       </a>
       <header className="public-header">
         <div className="public-header-inner">
-          <Link className="public-brand" to="/" aria-label="Founder DNA home">
+          <Link className="public-brand" to="/founder" aria-label="Founder DNA home">
             <BrandMark reversed={resolvedTheme === "dark"} tagline />
           </Link>
 

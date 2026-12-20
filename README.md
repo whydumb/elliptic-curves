@@ -1,8 +1,16 @@
+# 타원곡선 연구 아카이브 (QTrace)
+
+arXiv와 GitHub에서 모은 타원곡선 연구, 연구자·팀 기록, 그리고 Q 위 타원곡선의
+랭크 하한 리더보드를 보여 주는 사이트입니다.
+
+- 사이트: https://founder-dna-one.vercel.app/ (첫 화면이 `/qtrace`로 이동합니다)
+- 같은 저장소에 Founder DNA 앱이 함께 있으며 `/founder`에서 열립니다.
 
 ## QTrace research leaderboard
 
-Open QTrace at `/qtrace/` from the public footer. The existing Founder DNA
-homepage and Vercel project root stay in place. The leaderboard uses
+The site root `/` redirects to QTrace at `/qtrace` (Vercel and the Express
+server). The Founder DNA homepage moved to `/founder`; its other routes are
+unchanged, and the QTrace header links back to it. The leaderboard uses
 [whydumb/site](https://github.com/whydumb/site/tree/c6deb82dfda320f17bbc0fbca3a83c1f57642dd6)
 as its base. The portable snapshot and external script live in
 `public/qtrace.html` and `public/qtrace.js`. No additional environment variables are required.

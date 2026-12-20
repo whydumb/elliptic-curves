@@ -605,6 +605,10 @@ app.post("/api/payments/checkout", requireAuth, async (request, response, next) 
   }
 });
 
+app.get("/", (_request, response) => {
+  response.redirect(307, "/qtrace");
+});
+
 app.get("/qtrace", (_request, response) => {
   response.sendFile(path.join(distDirectory, "qtrace.html"));
 });
