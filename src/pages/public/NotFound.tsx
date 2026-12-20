@@ -11,7 +11,7 @@ export function NotFound() {
         The page may have moved, or the link may be incomplete. Return to the
         Founder DNA home page and choose a known next step.
       </p>
-      <Link className="button button-primary button-large" to="/">
+      <Link className="button button-primary button-large" to="/founder">
         <ArrowLeft size={17} /> Back to home
       </Link>
     </section>

@@ -8,6 +8,13 @@
       "includeFiles": "server/**"
     }
   },
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/qtrace",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/qtrace",

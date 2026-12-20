@@ -38,7 +38,7 @@ export function PasswordReset() {
   return (
     <main className="auth-page auth-reset-page">
       <section className="auth-brand-panel">
-        <Link to="/" className="auth-brand-link" aria-label="Founder DNA home">
+        <Link to="/founder" className="auth-brand-link" aria-label="Founder DNA home">
           <BrandMark reversed tagline />
         </Link>
         <div className="auth-brand-message">

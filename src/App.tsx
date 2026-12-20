@@ -36,6 +36,11 @@ const pageMetadata: Record<string, { title: string; description: string }> = {
     description:
       "Identify latent founder potential, validate local opportunity, and incubate evidence-backed companies with human-approved AI.",
   },
+  "/founder": {
+    title: "Founder DNA — From overlooked potential to new employers",
+    description:
+      "Identify latent founder potential, validate local opportunity, and incubate evidence-backed companies with human-approved AI.",
+  },
   "/how-it-works": {
     title: "How it works — Founder DNA",
     description:
@@ -172,6 +177,7 @@ export default function App() {
       {showSplash && <BrandSplash onComplete={completeSplash} />}
       <Routes>
         <Route path="/" element={<PublicPage><Landing /></PublicPage>} />
+        <Route path="/founder" element={<PublicPage><Landing /></PublicPage>} />
         <Route
           path="/how-it-works"
           element={<PublicPage><HowItWorks /></PublicPage>}

@@ -122,7 +122,7 @@ export function AuthPage({ mode }: { mode: "login" | "signup" }) {
   return (
     <main className="auth-page">
       <section className="auth-brand-panel">
-        <Link to="/" className="auth-brand-link" aria-label="Founder DNA home">
+        <Link to="/founder" className="auth-brand-link" aria-label="Founder DNA home">
           <BrandMark reversed tagline />
         </Link>
         <div className="auth-brand-message">
@@ -150,7 +150,7 @@ export function AuthPage({ mode }: { mode: "login" | "signup" }) {
 
       <section className="auth-form-panel">
         <div className="auth-mobile-top">
-          <Link to="/" aria-label="Founder DNA home">
+          <Link to="/founder" aria-label="Founder DNA home">
             <BrandMark reversed={resolvedTheme === "dark"} />
           </Link>
           <ThemeToggle />
