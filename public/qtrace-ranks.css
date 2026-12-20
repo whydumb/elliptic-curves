@@ -77,3 +77,67 @@
   .qr-classes{grid-template-columns:1fr;gap:4px}
   .qr-classes dd+dt{margin-top:8px}
 }
+/* Board overview: structure adapted from arc-explainer's Kaggle leaderboard (MIT). */
+#qr-overview{display:grid;gap:14px;margin-bottom:14px;font-variant-numeric:tabular-nums}
+#qr-overview section.qo{padding:20px 24px}
+.qo h3{margin:0 0 4px;font-size:19px;color:#192f3b}
+.qo h4{margin:0 0 2px;font-size:15px;color:#192f3b}
+.qo-note,.qo-sub{color:#506571;font-size:13px;line-height:1.6;margin:0 0 10px}
+.qo-sub{margin:4px 0 0}
+.qo-empty{color:#647285;font-size:14px;list-style:none}
+.qo-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.qo-tile{background:white;border:1px solid #dde4e9;border-top:3px solid #c3d3d6;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.qo-tile span{font-size:13px;color:#506571}
+.qo-tile strong{font-size:24px;color:#12574e}
+.qo-tile small{font-size:12px;color:#647285}
+.qo-t-top{border-top-color:#192f3b}.qo-t-10{border-top-color:#c9971c}.qo-t-100{border-top-color:#0f8a7a}.qo-t-1000{border-top-color:#8b95a7}
+.qo-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.qo-card{border:1px solid #dde4e9;border-radius:11px;padding:11px 13px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.qo-card.watched{border-color:#d8b44a;background:#fffbef}
+.qo-card-head{display:flex;justify-content:space-between;align-items:center;color:#506571;font-size:13px;font-weight:600}
+.qo-card strong{font-size:22px;color:#12574e}
+.qo-card strong small{font-size:13px;color:#647285;font-weight:500}
+.qo-card p{margin:0;font-size:12px;color:#506571}
+.qo-spark{width:100%;height:30px}
+.qo-name{padding:0;border:0;background:none;color:#006c60;font-weight:650;font-size:15px;text-align:left;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.qo-name:hover{text-decoration:underline}
+.qo-star{padding:0 2px;border:0;background:none;font-size:17px;line-height:1;color:#9aa8b1;cursor:pointer}
+.qo-star.on{color:#c9971c}
+#qr-results .qo-star{margin-right:6px}
+.qo-facts{display:flex;flex-wrap:wrap;gap:10px 0;margin:6px 0 14px}
+.qo-facts>div{flex:1 1 200px;border-left:3px solid #cfe2dd;padding:2px 14px;display:flex;flex-direction:column}
+.qo-facts strong{font-size:20px;color:#12574e}
+.qo-facts span{font-size:13px;color:#506571}
+.qo-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
+.qo-stories ol,.qo-list{list-style:none;margin:0;padding:0}
+.qo-stories li,.qo-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6ecef;min-width:0}
+.qo-stories li>div,.qo-list li>div{display:flex;flex-direction:column;min-width:0}
+.qo-stories li small,.qo-list li small{font-size:12px;color:#647285}
+.qo-stories li b,.qo-list li b{white-space:nowrap;color:#192f3b;font-size:14px}
+.qo a{color:#006c60;font-weight:600}
+.qo-grid{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
+.qo-chart{width:100%;height:auto;display:block;font-size:11px;fill:#647285}
+.qo-chart .qo-end{font-size:11px;font-weight:650}
+.qo-bars{margin-top:2px}
+.qo-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#506571;margin-bottom:6px}
+.qo-legend i{display:inline-block;width:12px;height:10px;margin-right:5px;vertical-align:-1px;border-radius:2px}
+.qo-legend i.dash{height:0;border-top:2px dashed;border-radius:0;vertical-align:3px}
+.qo-recent{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.qo-recent>div{border-left:3px solid #cfe2dd;padding:2px 10px;display:flex;flex-direction:column}
+.qo-recent strong{font-size:18px;color:#12574e}
+.qo-recent span{font-size:12px;color:#506571}
+.qo-seg{display:inline-flex;border:1px solid #c9d6da;border-radius:8px;overflow:hidden;margin-bottom:8px}
+.qo-seg button{padding:6px 12px;font-size:13px;color:#526775;border:0;background:white;cursor:pointer}
+.qo-seg button+button{border-left:1px solid #c9d6da}
+.qo-seg button[aria-pressed=true]{background:#e7f6f1;color:#0b5d52;font-weight:650}
+@media(max-width:980px){
+  .qo-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .qo-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  #qr-overview section.qo{padding:16px 14px}
+  .qo-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .qo-stories{grid-template-columns:1fr}
+  .qo-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .qo-recent{grid-template-columns:1fr}
+}

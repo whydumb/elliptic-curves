@@ -45,6 +45,21 @@ reviewed subset in `public/qtrace-ranks.js`. Check the linked curve comments
 and [Dujella's record history](https://dujella.github.io/tors/rankhist.html)
 before extending them. Submitter names alone are insufficient for attribution.
 
+#### Board overview
+
+Above the rank table, `public/qtrace-ranks-overview.js` summarizes the same feed:
+
+- tiles for the highest lower bound and the 10th, 100th and 1,000th curves
+- top and watched submitter cards
+- this week's stories (busiest submitters, high new curves, raised personal bests, new submitters, steady submitters, curves one step below the record)
+- the curve count per lower bound
+- the last 24 hours
+- daily record and cut lines over time, plus a chart of watched submitters
+
+A Submitters tab ranks ICARM accounts by best bound, the number of curves at that bound, and all curves. Watched submitters stay in the browser's localStorage. The feed keeps one record per isomorphism class, so the history lines rebuild past days only from the records still kept. Submitters are ICARM accounts and may differ from the discoverers.
+
+The layout and calculations adapt the Kaggle leaderboard page of [arc-explainer](https://github.com/82deutschmark/arc-explainer) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 This research made use of the [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/),
 maintained by the Institute for Computer-Aided Reasoning in Mathematics
 (ICARM) under NSF Grant DMS 2425401.
